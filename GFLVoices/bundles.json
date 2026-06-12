@@ -1,0 +1,24 @@
+{
+    "manifest":[
+        {
+            "key": "voices/Robella/Audio/robella_audio.bundle",
+            "dependencyKeys": []
+        },
+        {
+            "key": "voices/Robella/Voices/robella_voice.bundle",
+            "dependencyKeys": [
+                "voices/Robella/Audio/robella_audio.bundle"
+            ]
+        },
+        {
+            "key": "voices/Alva/Audio/alva_audio.bundle",
+            "dependencyKeys": []
+        },
+        {
+            "key": "voices/Alva/Voices/alva_voice.bundle",
+            "dependencyKeys": [
+                "voices/Alva/Audio/alva_audio.bundle"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+  "690de7656fed179852fba257": {
+    "locales": {
+      "en": "Robella"
+    },
+    "name": "Robella",
+    "bundlePath": "voices/Robella/Voices/robella_voice.bundle",
+    "addVoiceToPlayer": true
+  },
+  "6a2bdf4ecce32aaa70257565": {
+    "locales": {
+      "en": "Alva"
+    },
+    "name": "Alva",
+    "bundlePath": "voices/Alva/Voices/alva_voice.bundle",
+    "addVoiceToPlayer": true
+  }
+}
