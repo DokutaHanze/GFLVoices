@@ -2,11 +2,7 @@
 
 Adds the dolls' voices from GFL2 to Tarkov
 
-Recommend you use SchizoPMC because since there isnt a lot of voice files to work with, I just decided to use the triggers from that mod.
-
-## Voice List
-
-Everyone except 4 dolls
+Smooth Talker recommended for version 4.1, Soppo recently added with a different voice structure compared to everyone
 
 ## Installing
 
