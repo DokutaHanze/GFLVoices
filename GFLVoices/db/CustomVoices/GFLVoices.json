@@ -5,7 +5,7 @@
     },
     "name": "Robella",
     "bundlePath": "voices/Robella/Voices/robella_voice.bundle",
-    "addVoiceToPlayer": true
+"addVoiceToPlayer": true
   },
   "6a2bdf4ecce32aaa70257565": {
     "locales": {
@@ -13,6 +13,446 @@
     },
     "name": "Alva",
     "bundlePath": "voices/Alva/Voices/alva_voice.bundle",
-    "addVoiceToPlayer": true
+"addVoiceToPlayer": true
+  },
+  "6a2d72e18b8b496b1d708b0b": {
+    "locales": {
+      "en": "Florence"
+    },
+    "name": "Florence",
+    "bundlePath": "voices/Florence/Voices/florence_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec5bd91bbc75a2c421309": {
+    "locales": {
+      "en": "Andoris"
+    },
+    "name": "Andoris",
+    "bundlePath": "voices/Andoris/Voices/andoris_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec5c991bbc75a2c42130a": {
+    "locales": {
+      "en": "Balthilde"
+    },
+    "name": "Balthilde",
+    "bundlePath": "voices/Balthilde/Voices/balthilde_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec5cf91bbc75a2c42130d": {
+    "locales": {
+      "en": "Basti"
+    },
+    "name": "Basti",
+    "bundlePath": "voices/Basti/Voices/basti_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec5db91bbc75a2c42130e": {
+    "locales": {
+      "en": "Belka"
+    },
+    "name": "Belka",
+    "bundlePath": "voices/Belka/Voices/belka_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec5e191bbc75a2c421310": {
+    "locales": {
+      "en": "Centaureissi"
+    },
+    "name": "Centaureissi",
+    "bundlePath": "voices/Centaureissi/Voices/centaureissi_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec5f391bbc75a2c421312": {
+    "locales": {
+      "en": "Cheeta"
+    },
+    "name": "Cheeta",
+    "bundlePath": "voices/Cheeta/Voices/cheeta_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec60391bbc75a2c421314": {
+    "locales": {
+      "en": "Cheyanne"
+    },
+    "name": "Cheyanne",
+    "bundlePath": "voices/Cheyanne/Voices/cheyanne_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec60891bbc75a2c421316": {
+    "locales": {
+      "en": "Colphne"
+    },
+    "name": "Colphne",
+    "bundlePath": "voices/Colphne/Voices/colphne_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec60e91bbc75a2c421318": {
+    "locales": {
+      "en": "Daiyan"
+    },
+    "name": "Daiyan",
+    "bundlePath": "voices/Daiyan/Voices/daiyan_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec61391bbc75a2c42131b": {
+    "locales": {
+      "en": "Dushevnaya"
+    },
+    "name": "Dushevnaya",
+    "bundlePath": "voices/Dushevnaya/Voices/dushevnaya_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec61891bbc75a2c42131d": {
+    "locales": {
+      "en": "Faye"
+    },
+    "name": "Faye",
+    "bundlePath": "voices/Faye/Voices/faye_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec61d91bbc75a2c421321": {
+    "locales": {
+      "en": "Groza"
+    },
+    "name": "Groza",
+    "bundlePath": "voices/Groza/Voices/groza_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec62491bbc75a2c421324": {
+    "locales": {
+      "en": "Harpsy"
+    },
+    "name": "Harpsy",
+    "bundlePath": "voices/Harpsy/Voices/harpsy_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec62891bbc75a2c421327": {
+    "locales": {
+      "en": "Helen"
+    },
+    "name": "Helen",
+    "bundlePath": "voices/Helen/Voices/helen_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec62c91bbc75a2c421329": {
+    "locales": {
+      "en": "Jiangyu"
+    },
+    "name": "Jiangyu",
+    "bundlePath": "voices/Jiangyu/Voices/jiangyu_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec63191bbc75a2c42132c": {
+    "locales": {
+      "en": "Klukai"
+    },
+    "name": "Klukai",
+    "bundlePath": "voices/Klukai/Voices/klukai_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec63591bbc75a2c42132f": {
+    "locales": {
+      "en": "Krolik"
+    },
+    "name": "Krolik",
+    "bundlePath": "voices/Krolik/Voices/krolik_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec63a91bbc75a2c421332": {
+    "locales": {
+      "en": "Ksenia"
+    },
+    "name": "Ksenia",
+    "bundlePath": "voices/Ksenia/Voices/ksenia_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec63f91bbc75a2c421335": {
+    "locales": {
+      "en": "Lainie"
+    },
+    "name": "Lainie",
+    "bundlePath": "voices/Lainie/Voices/lainie_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec64791bbc75a2c421338": {
+    "locales": {
+      "en": "Lenna"
+    },
+    "name": "Lenna",
+    "bundlePath": "voices/Lenna/Voices/lenna_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec64b91bbc75a2c42133b": {
+    "locales": {
+      "en": "Leva"
+    },
+    "name": "Leva",
+    "bundlePath": "voices/Leva/Voices/leva_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec65291bbc75a2c42133d": {
+    "locales": {
+      "en": "Lewis"
+    },
+    "name": "Lewis",
+    "bundlePath": "voices/Lewis/Voices/lewis_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec65691bbc75a2c421340": {
+    "locales": {
+      "en": "Lind"
+    },
+    "name": "Lind",
+    "bundlePath": "voices/Lind/Voices/lind_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec65a91bbc75a2c421342": {
+    "locales": {
+      "en": "Littara"
+    },
+    "name": "Littara",
+    "bundlePath": "voices/Littara/Voices/littara_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec65e91bbc75a2c421345": {
+    "locales": {
+      "en": "Liushih"
+    },
+    "name": "Liushih",
+    "bundlePath": "voices/Liushih/Voices/liushih_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec66291bbc75a2c421348": {
+    "locales": {
+      "en": "Loreley"
+    },
+    "name": "Loreley",
+    "bundlePath": "voices/Loreley/Voices/loreley_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec66691bbc75a2c42134b": {
+    "locales": {
+      "en": "Lotta"
+    },
+    "name": "Lotta",
+    "bundlePath": "voices/Lotta/Voices/lotta_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec66a91bbc75a2c42134e": {
+    "locales": {
+      "en": "Makiatto"
+    },
+    "name": "Makiatto",
+    "bundlePath": "voices/Makiatto/Voices/makiatto_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec66e91bbc75a2c421351": {
+    "locales": {
+      "en": "Mechty"
+    },
+    "name": "Mechty",
+    "bundlePath": "voices/Mechty/Voices/mechty_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec67291bbc75a2c421353": {
+    "locales": {
+      "en": "Mosin"
+    },
+    "name": "Mosin",
+    "bundlePath": "voices/Mosin/Voices/mosin_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec67691bbc75a2c421356": {
+    "locales": {
+      "en": "Nagant"
+    },
+    "name": "Nagant",
+    "bundlePath": "voices/Nagant/Voices/nagant_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec67a91bbc75a2c421359": {
+    "locales": {
+      "en": "Nemesis"
+    },
+    "name": "Nemesis",
+    "bundlePath": "voices/Nemesis/Voices/nemesis_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec67f91bbc75a2c42135c": {
+    "locales": {
+      "en": "Nikketa"
+    },
+    "name": "Nikketa",
+    "bundlePath": "voices/Nikketa/Voices/nikketa_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec68491bbc75a2c42135f": {
+    "locales": {
+      "en": "Ots"
+    },
+    "name": "Ots",
+    "bundlePath": "voices/Ots/Voices/ots_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec68891bbc75a2c421362": {
+    "locales": {
+      "en": "Papasha"
+    },
+    "name": "Papasha",
+    "bundlePath": "voices/Papasha/Voices/papasha_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec68c91bbc75a2c421365": {
+    "locales": {
+      "en": "Peri"
+    },
+    "name": "Peri",
+    "bundlePath": "voices/Peri/Voices/peri_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec69391bbc75a2c421368": {
+    "locales": {
+      "en": "Peritya"
+    },
+    "name": "Peritya",
+    "bundlePath": "voices/Peritya/Voices/peritya_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec69791bbc75a2c42136b": {
+    "locales": {
+      "en": "Phaetusa"
+    },
+    "name": "Phaetusa",
+    "bundlePath": "voices/Phaetusa/Voices/phaetusa_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec69c91bbc75a2c42136d": {
+    "locales": {
+      "en": "Qiongjiu"
+    },
+    "name": "Qiongjiu",
+    "bundlePath": "voices/Qiongjiu/Voices/qiongjiu_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6a191bbc75a2c421370": {
+    "locales": {
+      "en": "Qiuhua"
+    },
+    "name": "Qiuhua",
+    "bundlePath": "voices/Qiuhua/Voices/qiuhua_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6a691bbc75a2c421372": {
+    "locales": {
+      "en": "Sabrina"
+    },
+    "name": "Sabrina",
+    "bundlePath": "voices/Sabrina/Voices/sabrina_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6a991bbc75a2c421375": {
+    "locales": {
+      "en": "Sakura"
+    },
+    "name": "Sakura",
+    "bundlePath": "voices/Sakura/Voices/sakura_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6ad91bbc75a2c421378": {
+    "locales": {
+      "en": "Sextans"
+    },
+    "name": "Sextans",
+    "bundlePath": "voices/Sextans/Voices/sextans_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6b191bbc75a2c42137b": {
+    "locales": {
+      "en": "Sharkry"
+    },
+    "name": "Sharkry",
+    "bundlePath": "voices/Sharkry/Voices/sharkry_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6b791bbc75a2c42137e": {
+    "locales": {
+      "en": "Springfield"
+    },
+    "name": "Springfield",
+    "bundlePath": "voices/Springfield/Voices/springfield_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6bb91bbc75a2c421380": {
+    "locales": {
+      "en": "Suomi"
+    },
+    "name": "Suomi",
+    "bundlePath": "voices/Suomi/Voices/suomi_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6bf91bbc75a2c421382": {
+    "locales": {
+      "en": "Tololo"
+    },
+    "name": "Tololo",
+    "bundlePath": "voices/Tololo/Voices/tololo_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6c491bbc75a2c421385": {
+    "locales": {
+      "en": "Ullrid"
+    },
+    "name": "Ullrid",
+    "bundlePath": "voices/Ullrid/Voices/ullrid_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6c991bbc75a2c421388": {
+    "locales": {
+      "en": "Vector"
+    },
+    "name": "Vector",
+    "bundlePath": "voices/Vector/Voices/vector_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6cd91bbc75a2c42138b": {
+    "locales": {
+      "en": "Vepley"
+    },
+    "name": "Vepley",
+    "bundlePath": "voices/Vepley/Voices/vepley_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6d191bbc75a2c42138e": {
+    "locales": {
+      "en": "Voymastina"
+    },
+    "name": "Voymastina",
+    "bundlePath": "voices/Voymastina/Voices/voymastina_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6d591bbc75a2c421391": {
+    "locales": {
+      "en": "Yoohee"
+    },
+    "name": "Yoohee",
+    "bundlePath": "voices/Yoohee/Voices/yoohee_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6a2ec6da91bbc75a2c421394": {
+    "locales": {
+      "en": "Zhaohui"
+    },
+    "name": "Zhaohui",
+    "bundlePath": "voices/Zhaohui/Voices/zhaohui_voice.bundle",
+"addVoiceToPlayer": true
+  },
+  "6aa2c37dd590ef30a827f005": {
+    "locales": {
+      "en": "Soppo"
+    },
+    "name": "Soppo",
+    "bundlePath": "voices/Soppo/Voices/soppo_voice.bundle",
+"addVoiceToPlayer": true
   }
 }
