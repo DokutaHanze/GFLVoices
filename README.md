@@ -15,3 +15,11 @@ Smooth Talker combined with SchizoPMC is recommended if you want your pmc to spe
 
 1. Change your selected voice back to a default voice.
 2. Delete the `GFLVoices` folder from your SPT installation.
+
+## Credits
+
+20fpsguy – Female PMC Voice
+The bot voice weighting system I used for GFLVoices was developed with reference to the implementation used by Female PMC Voice. 
+
+MICA Team / Sunborn
+Girls' Frontline and Girls' Frontline 2 characters and voice assets belong to their respective rights holders.
