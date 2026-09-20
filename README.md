@@ -23,3 +23,6 @@ The bot voice weighting system I used for GFLVoices was developed with reference
 
 MICA Team / Sunborn
 Girls' Frontline and Girls' Frontline 2 characters and voice assets belong to their respective rights holders.
+
+AvienReactor - JellyVoices
+Their guide helped me in making this voice mod, it would not exist without it.
