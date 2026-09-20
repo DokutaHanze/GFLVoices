@@ -2,7 +2,7 @@
 
 Adds the dolls' voices from GFL2 to Tarkov
 
-Smooth Talker recommended for version 4.1, Soppo recently added with a different voice structure compared to everyone
+Smooth Talker combined with SchizoPMC is recommended if you want your pmc to speak.
 
 ## Installing
 
